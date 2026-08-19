@@ -52,4 +52,4 @@ INSERT INTO qna (title, content, writer) VALUES
 ('알림 설정 방법', '원하는 조건(역세권, 보증금 1억 이하)의 매물이 올라왔을 때 푸시 알림을 받을 수 있나요?', 'push_alarm'),
 ('중개사 회원가입 절차', '공인중개사 사무소 대표입니다. 파트너 중개사로 등록하려면 어떻게 해야 하나요?', 'realtor_kim'),
 ('비밀번호 찾기 오류', '계정 비밀번호 재설정 이메일이 오지 않는데 확인해 주실 수 있나요?', 'user_help');
-SELECT * FROM qna
+SELECT * FROM qna;
