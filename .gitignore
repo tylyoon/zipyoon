@@ -37,8 +37,10 @@ __pycache__/
 *.so
 
 # Distribution / packaging
+
 .gradle
 .Python
+bin/
 build/
 develop-eggs/
 dist/

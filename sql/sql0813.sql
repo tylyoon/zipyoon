@@ -1,12 +1,12 @@
 #DROP TABLE IF EXISTS qna;
 
 -- UTF-8(utf8mb4) 인코딩 설정으로 스키마 생성
-CREATE DATABASE IF NOT EXISTS homepick
+CREATE DATABASE IF NOT EXISTS zipyoon
 DEFAULT CHARACTER SET utf8mb4
 DEFAULT COLLATE utf8mb4_unicode_ci;
 
 -- 생성된 스키마 사용
-USE homepick;
+USE zipyoon;
 
 -- qna --
 CREATE TABLE qna (
