@@ -1,7 +1,7 @@
-package com.onrender.homepick.service;
+package com.onrender.zipyoon.service;
 
-import com.onrender.homepick.dto.QnaDto;
-import com.onrender.homepick.repository.QnaRepository;
+import com.onrender.zipyoon.dto.QnaDto;
+import com.onrender.zipyoon.repository.QnaRepository;
 import org.springframework.stereotype.Service;
 
 import java.util.List;

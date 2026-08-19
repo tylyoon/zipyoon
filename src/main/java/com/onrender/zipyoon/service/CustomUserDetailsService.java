@@ -1,9 +1,9 @@
-package com.onrender.homepick.service;
+package com.onrender.zipyoon.service;
 
 
 
-import com.onrender.homepick.dto.MemberJoinDto;
-import com.onrender.homepick.repository.MemberRepository;
+import com.onrender.zipyoon.dto.MemberJoinDto;
+import com.onrender.zipyoon.repository.MemberRepository;
 import org.springframework.security.core.userdetails.User;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;

@@ -1,8 +1,8 @@
-package com.onrender.homepick.service;
+package com.onrender.zipyoon.service;
 
 
-import com.onrender.homepick.dto.MemberJoinDto;
-import com.onrender.homepick.repository.MemberRepository;
+import com.onrender.zipyoon.dto.MemberJoinDto;
+import com.onrender.zipyoon.repository.MemberRepository;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 
